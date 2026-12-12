@@ -28,6 +28,7 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0001-two-sum/) | Easy |
+| [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
@@ -43,6 +44,7 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0061-rotate-list/) | Medium |
+| [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,9 +89,11 @@ Each problem folder contains:
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
