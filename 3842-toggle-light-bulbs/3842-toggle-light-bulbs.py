@@ -4,14 +4,14 @@ class Solution(object):
         :type bulbs: List[int]
         :rtype: List[int]
         """
-        ans = {}
-        n = len(bulbs)
-        for i in range(n):
-            if bulbs[i] not in ans:
-                ans[bulbs[i]] = True
+        ans = set()
+        
+        for i in bulbs:
+            if i in ans:
+                ans.remove(i)
             else:
-                del ans[bulbs[i]]
-        return sorted(ans.keys())
+                ans.add(i)
+        return sorted(ans)
         
                  
         
