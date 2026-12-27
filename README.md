@@ -31,6 +31,7 @@ Each problem folder contains:
 | [0042-trapping-rain-water](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
@@ -59,11 +60,13 @@ Each problem folder contains:
 | ------- | ------- |
 | [0100-same-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0101-symmetric-tree/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0101-symmetric-tree/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,4 +129,8 @@ Each problem folder contains:
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
 | [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
