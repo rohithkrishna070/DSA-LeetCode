@@ -87,6 +87,7 @@ Each problem folder contains:
 | [0002-add-two-numbers](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,8 +120,10 @@ Each problem folder contains:
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
+| [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
