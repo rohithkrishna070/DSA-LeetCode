@@ -35,6 +35,7 @@ Each problem folder contains:
 | [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +88,7 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
