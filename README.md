@@ -29,6 +29,7 @@ Each problem folder contains:
 | ------- | ------- |
 | [0001-two-sum](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0042-trapping-rain-water](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0200-number-of-islands](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -60,12 +61,14 @@ Each problem folder contains:
 | ------- | ------- |
 | [0100-same-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0101-symmetric-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0101-symmetric-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -132,5 +135,10 @@ Each problem folder contains:
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
