@@ -33,6 +33,7 @@ Each problem folder contains:
 | [0969-pancake-sorting](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0969-pancake-sorting/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
@@ -40,6 +41,7 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0001-two-sum/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -134,6 +136,7 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -144,4 +147,8 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0200-number-of-islands/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
