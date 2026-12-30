@@ -121,6 +121,7 @@ Each problem folder contains:
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -135,6 +136,7 @@ Each problem folder contains:
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -151,4 +153,8 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
