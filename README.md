@@ -139,6 +139,7 @@ Each problem folder contains:
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0043-multiply-strings](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0043-multiply-strings/) | Medium |
+| [0093-restore-ip-addresses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -159,4 +160,8 @@ Each problem folder contains:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0093-restore-ip-addresses](https://github.com/rohithkrishna070/DSA-LeetCode/tree/main/0093-restore-ip-addresses/) | Medium |
 <!---LeetCode Topics End-->
