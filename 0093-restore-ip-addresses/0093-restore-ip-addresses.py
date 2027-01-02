@@ -3,7 +3,6 @@ class Solution(object):
         ans = []
 
         def backtrack(index, path):
-            # Exactly 4 parts
             if len(path) == 4:
                 if index == len(s):
                     ans.append(".".join(path))
